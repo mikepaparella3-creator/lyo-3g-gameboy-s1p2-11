@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8ecb042e8f828bf47b74d14169eab523, type: 3}
+  m_Name: BasicChest
+  m_EditorClassIdentifier: Assembly-CSharp::ChestItemsPool
+  itemProbabilityData:
+  - item: {fileID: 4948813166755820311, guid: 991582445292fe14ab002691c4dd6044, type: 3}
+    probability: 0.28
+  - item: {fileID: 4948813166755820311, guid: e33aefa3adef31b488f50b0611129ab0, type: 3}
+    probability: 0.16
+  - item: {fileID: 4948813166755820311, guid: 6ee4013956dd3404285404230b5abcdc, type: 3}
+    probability: 0.16
+  - item: {fileID: 6104215580837840094, guid: c9af5161b21c40f79a3a1933b5a971c2, type: 3}
+    probability: 0.2
+  - item: {fileID: 7057432134732763319, guid: d537f31f3f5d40eca7414787e681f273, type: 3}
+    probability: 0.2

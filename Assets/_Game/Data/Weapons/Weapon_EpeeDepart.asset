@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d38b4800cdea5374eb0d0a88ac6fdd2f, type: 3}
+  m_Name: Weapon_EpeeDepart
+  m_EditorClassIdentifier: Assembly-CSharp::WeaponDefinition
+  _displayName: "\xC9p\xE9e de d\xE9part"
+  _weaponType: 0
+  _element: 0
+  _damage: 20
+  _cooldown: 0.55
+  _actionDuration: 0.38
+  _range: 1.15
+  _hitRadius: 1
+  _projectileSpeed: 0.1
+  _equippedVisualPrefab: {fileID: 1859857322088363663, guid: 3aa36eea55c70c5448d8d9c3c3c9f296, type: 3}
+  _projectilePrefab: {fileID: 0}
+  _animationTrigger: GreatSwordBasicAttack
+  _uiColor: {r: 0.85, g: 0.9, b: 1, a: 1}
